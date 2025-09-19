@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lelameid — Private Education</title>
+  <meta name="description" content="Lelameid — Private Education. Empowering Parents. Inspiring Learners." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-VVZj37A4KC3Onux+9DaOTPygmkMrjeL5z4i+3T0v6d3zi+qMrC3+4Oq/1CmrJy39mzt9vfU4ND4iPVucr7vf+3AI/" crossorigin="anonymous" />
+</head>
+<body>
+  <!-- Skip to content for accessibility -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Lelameid Home">
+        <img src="assets/logo.svg" alt="Lelameid logo" />
+      </a>
+      <nav class="nav" aria-label="Main">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-menu">
+          <span class="sr-only">Menu</span>
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+        <ul id="primary-menu" class="menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#join">Join / Register</a></li>
+          <!-- <li><a href="#curriculum">Tools &amp; Curriculum</a></li> -->
+          <!-- <li><a href="#endorsements">Endorsements</a></li> -->
+          <!-- <li><a href="#donate">Donate</a></li> -->
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="btn btn-outline" href="#parent-portal">Parent Portal</a></li>
+        </ul>
+      </nav>
+      <a class="phone-cta" href="tel:+10000000000">Call: (000) 000‑0000</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section id="home" class="section hero">
+      <div class="pattern pattern-hero" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Empowering Parents. Inspiring Learners.</h1>
+          <p>Private education resources, tools, and a community that nurtures curiosity and character.</p>
+          <div class="cta-group">
+            <a href="#join" class="btn btn-primary">Join Now</a>
+            <a href="#about" class="btn btn-secondary">Learn More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Curved divider -->
+      <div class="divider bottom">
+        <svg viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0,96 C240,176 480,176 720,128 C960,80 1200,0 1440,48 L1440,160 L0,160 Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Mission / Definition -->
+    <section id="about" class="section mission">
+      <div class="pattern pattern-subtle" aria-hidden="true"></div>
+      <div class="container grid-2">
+        <div>
+          <h2>Our Mission</h2>
+          <p>Lelameid partners with families to cultivate scholarship, integrity, and purpose. We provide a supportive curriculum, mentorship, and tools that make quality education simple and accessible.</p>
+          <ul class="pill-list">
+            <li>Inspiring</li><li>Warm</li><li>Structured</li><li>Student‑Centered</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>What defines Lelameid?</h3>
+          <p>We blend classical learning with modern methods, equipping learners with critical thinking, creativity, and character.</p>
+          <a class="link-arrow" href="#curriculum">Explore the curriculum</a>
+        </div>
+      </div>
+      <div class="divider top flip">
+        <svg viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0,96 C240,176 480,176 720,128 C960,80 1200,0 1440,48 L1440,160 L0,160 Z"></path>
+        </svg>
+      </div>
+      <div class="divider bottom">
+        <svg viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0,96 C240,176 480,176 720,128 C960,80 1200,0 1440,48 L1440,160 L0,160 Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Join / Register -->
+    <section id="join" class="section join">
+      <div class="container grid-2">
+        <div>
+          <h2>Join / Register</h2>
+          <p>Start your journey with Lelameid. Tell us a bit about your family and goals, and we’ll follow up with next steps.</p>
+        </div>
+        <form class="form card" onsubmit="event.preventDefault(); fakeSubmit(this, 'join');">
+          <div class="grid">
+            <label>First Name<input type="text" required></label>
+            <label>Last Name<input type="text" required></label>
+            <label class="full">Email Address<input type="email" required></label>
+            <label class="full">Address<input type="text"></label>
+            <label>City<input type="text"></label>
+            <label>State<input type="text"></label>
+            <label>Zip<input type="text" inputmode="numeric" pattern="\d*"></label>
+            <label class="full">Phone Number<input type="tel"></label>
+            <label class="full">Comments<textarea rows="4"></textarea></label>
+          </div>
+          <button class="btn btn-primary" type="submit">Submit</button>
+          <p class="form-note" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="divider bottom">
+        <svg viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0,96 C240,176 480,176 720,128 C960,80 1200,0 1440,48 L1440,160 L0,160 Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Donate -->
+    <section id="donate" class="section donate">
+      <div class="container grid-2">
+        <div class="donate-copy">
+          <h2>Support Our Mission</h2>
+          <p>Your gift helps provide resources, mentorship, and curriculum to families pursuing quality private education.</p>
+        </div>
+        <form class="form card overlay" onsubmit="event.preventDefault(); fakeSubmit(this, 'donate');">
+          <label class="full">Full Name<input type="text" required></label>
+          <label class="full">Email Address<input type="email" required></label>
+          <div class="grid">
+            <label>Card Number<input type="text" inputmode="numeric" placeholder="1234 5678 9012 3456" required></label>
+            <label>Exp Date<input type="text" placeholder="MM/YY" required></label>
+            <label>CVV<input type="password" placeholder="***" required></label>
+            <label>Zipcode<input type="text" inputmode="numeric"></label>
+          </div>
+          <label class="full">Comments<textarea rows="3"></textarea></label>
+          <button class="btn btn-secondary" type="submit">Donate Today</button>
+          <p class="form-note" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="divider bottom">
+        <svg viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0,96 C240,176 480,176 720,128 C960,80 1200,0 1440,48 L1440,160 L0,160 Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Curriculum -->
+    <section id="curriculum" class="section curriculum">
+      <div class="pattern pattern-grid" aria-hidden="true"></div>
+      <div class="container grid-3">
+        <div class="curric-item card">
+          <h3>Core Studies</h3>
+          <p>Math, science, literature, and history built on mastery and curiosity.</p>
+        </div>
+        <div class="curric-item card">
+          <h3>Tools &amp; Guidance</h3>
+          <p>Weekly plans, progress trackers, and support for parents and students.</p>
+        </div>
+        <div class="curric-item card">
+          <h3>Enrichment</h3>
+          <p>Clubs, arts, and service opportunities that shape well‑rounded learners.</p>
+        </div>
+      </div>
+      <div class="banner center" id="parent-portal">
+        <h3>Parent Portal</h3>
+        <p>Access schedules, resources, and student updates.</p>
+        <a class="btn btn-outline" href="#!" role="button">Login</a>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section testimonials">
+      <div class="container">
+        <h2>What Families Say</h2>
+        <div class="carousel" data-carousel>
+          <div class="carousel-track">
+            <article class="testimonial card">
+              <p>“Lelameid made private education feel doable and inspiring for our family.”</p>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <span class="author">— Parent of Grade 6</span>
+            </article>
+            <article class="testimonial card">
+              <p>“The tools and mentorship helped my child grow confident and curious.”</p>
+              <div class="stars">★★★★★</div>
+              <span class="author">— Parent of Grade 3</span>
+            </article>
+            <article class="testimonial card">
+              <p>“Clear structure, warm community, and excellent resources.”</p>
+              <div class="stars">★★★★★</div>
+              <span class="author">— Parent of Grade 9</span>
+            </article>
+          </div>
+    
+        </div>
+      </div>
+    </section>
+
+    <!-- Endorsements -->
+    <section id="endorsements" class="section endorsements">
+      <div class="container">
+        <h2>Endorsements</h2>
+     <div class="endorse-grid">
+  <div class="endorse card">
+    <i class="fas fa-graduation-cap"></i>
+    <h4>Academy One</h4>
+  </div>
+  <div class="endorse card">
+    <i class="fas fa-users"></i>
+    <h4>Scholars Group</h4>
+  </div>
+  <div class="endorse card">
+    <i class="fas fa-lightbulb"></i>
+    <h4>MentorWorks</h4>
+  </div>
+  <div class="endorse card">
+    <i class="fas fa-microscope"></i>
+    <h4>Bright Labs</h4>
+  </div>
+</div>
+
+      </div>
+      <div class="divider bottom">
+        <svg viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0,96 C240,176 480,176 720,128 C960,80 1200,0 1440,48 L1440,160 L0,160 Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Count Up -->
+    <section id="impact" class="section impact">
+      <div class="container impact-grid">
+        <div class="metric card"><span class="count" data-target="200">0</span><p>Parents Engaged</p></div>
+        <div class="metric card"><span class="count" data-target="1000">0</span><p>Students Impacted</p></div>
+        <div class="metric card"><span class="count" data-target="25">0</span><p>Programs &amp; Clubs</p></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+      <div class="container grid-2">
+        <div>
+          <h2>Contact Us</h2>
+          <p><strong>Organization:</strong> Lelameid</p>
+          <p><strong>Email:</strong> <a href="mailto:info@lelameid.com">info@lelameid.com</a></p>
+          <p><strong>Address:</strong> 123 Education Way, City, ST 00000</p>
+        </div>
+        <form class="form card" onsubmit="event.preventDefault(); fakeSubmit(this, 'contact');">
+          <label class="full">Name<input type="text" required></label>
+          <label class="full">Email Address<input type="email" required></label>
+          <label class="full">Comments<textarea rows="4"></textarea></label>
+          <button class="btn btn-primary" type="submit">Send</button>
+          <p class="form-note" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo.svg" alt="Lelameid logo" />
+        <p class="foot-mission">Partnering with families to nurture scholarship, integrity, and purpose.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="foot-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#curriculum">Curriculum</a></li>
+          <li><a href="#endorsements">Endorsements</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <form class="subscribe" onsubmit="event.preventDefault(); fakeSubmit(this, 'subscribe');">
+        <label for="sub-email" class="sr-only">Email</label>
+        <input id="sub-email" type="email" placeholder="Email address" required />
+        <button class="btn btn-secondary" type="submit">Subscribe</button>
+        <p class="form-note" aria-live="polite"></p>
+      </form>
+      <div class="foot-meta">
+<div class="socials" aria-label="Social links">
+  <a href="https://www.facebook.com/" aria-label="Facebook" target="_blank" rel="noopener">
+    <i class="fab fa-facebook-f" aria-hidden="true"></i>
+  </a>
+  <a href="https://www.instagram.com/" aria-label="Instagram" target="_blank" rel="noopener">
+    <i class="fab fa-instagram" aria-hidden="true"></i>
+  </a>
+  <a href="https://twitter.com/" aria-label="Twitter" target="_blank" rel="noopener">
+    <i class="fab fa-twitter" aria-hidden="true"></i>
+  </a>
+</div>
+
+        <p>© <span id="year"></span> Lelameid. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
